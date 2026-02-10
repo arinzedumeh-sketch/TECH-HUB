@@ -1,2 +1,2 @@
-# TECH-HUB
-project
+# CV
+My personal website
